@@ -1,0 +1,24 @@
+=== Información del sistema ===
+
+Comando: uname -a
+Resultado: Linux localhost 4.9.186-22986754 #1 SMP PREEMPT Fri Jul 29 14:37:53 KST 2022 aarch64 Android
+
+¿Qué información muestra?
+- Nombre del kernel: Linux
+- Nombre del host: localhost
+- Versión del kernel: 4.9.186-22986754
+- Fecha de compilación: Fri Jul 29 14:37:53 KST 2022
+- Arquitectura: aarch64 (ARM de 64 bits)
+- Sistema operativo: Android
+
+Comando: whoami
+Resultado: u0_a693
+
+¿Qué información muestra?
+- Muestra el nombre de usuario actual del sistema: u0_a693
+
+¿Por qué es útil conocer información del sistema cuando se administra un servidor?
+- Permite identificar la versión del kernel y detectar vulnerabilidades de seguridad.
+- Ayuda a saber si el sistema necesita actualizaciones o parches.
+- Permite verificar la arquitectura del hardware para instalar software compatible.
+- Conocer el usuario actual es importante para gestionar permisos y accesos.
